@@ -1,0 +1,8 @@
+Model,Imbalance,CV ROC-AUC,Best params
+XGBoost,scale_pos_weight,0.787,"{'clf__subsample': 0.8, 'clf__n_estimators': 200, 'clf__max_depth': 4, 'clf__learning_rate': 0.03, 'clf__colsample_bytree': 0.8}"
+Random Forest,none,0.7869,"{'clf__n_estimators': 500, 'clf__min_samples_leaf': 20, 'clf__max_features': 'sqrt', 'clf__max_depth': None}"
+Random Forest,balanced,0.7864,"{'clf__n_estimators': 500, 'clf__min_samples_leaf': 20, 'clf__max_features': 'sqrt', 'clf__max_depth': None}"
+Random Forest,smote,0.7835,"{'clf__n_estimators': 500, 'clf__min_samples_leaf': 20, 'clf__max_features': 0.5, 'clf__max_depth': 8}"
+Logistic Regression,balanced,0.7661,"{'clf__C': 1, 'clf__penalty': 'l1'}"
+Logistic Regression,smote,0.7641,"{'clf__C': 0.1, 'clf__penalty': 'l1'}"
+Logistic Regression,none,0.7631,"{'clf__C': 0.1, 'clf__penalty': 'l1'}"
